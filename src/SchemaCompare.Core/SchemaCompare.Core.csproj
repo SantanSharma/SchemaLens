@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>SchemaLens.Core</RootNamespace>
+    <AssemblyName>SchemaLens.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SqlServer.DacFx" />
+    <PackageReference Include="Microsoft.Data.SqlClient" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="SchemaLens.Api" />
+    <InternalsVisibleTo Include="schemalens" />
+    <InternalsVisibleTo Include="SchemaLens.Tests" />
+  </ItemGroup>
+
+</Project>

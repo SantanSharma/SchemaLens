@@ -1,0 +1,50 @@
+# Build output
+bin/
+obj/
+out/
+dist/
+build/
+*.user
+*.suo
+.vs/
+
+# .NET tooling
+*.nupkg
+*.snupkg
+artifacts/
+TestResults/
+coverage/
+*.coverage
+*.trx
+
+# VSIX
+*.vsix
+
+# Node / web
+node_modules/
+.npm/
+.pnp.*
+.yarn/
+.parcel-cache/
+.vite/
+.eslintcache
+
+# IDE / OS
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Local config
+*.local
+.env
+.env.*
+!.env.example
+
+# SchemaLens runtime data
+logs/
+*.log
+diagnostics-*.zip

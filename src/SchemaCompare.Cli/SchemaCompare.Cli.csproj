@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>SchemaLens.Cli</RootNamespace>
+    <AssemblyName>schemalens</AssemblyName>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>schemalens</ToolCommandName>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SchemaCompare.Core\SchemaCompare.Core.csproj" />
+  </ItemGroup>
+
+</Project>

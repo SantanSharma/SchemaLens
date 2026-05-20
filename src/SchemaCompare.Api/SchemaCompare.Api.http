@@ -1,0 +1,6 @@
+@SchemaCompare.Api_HostAddress = http://localhost:5063
+
+GET {{SchemaCompare.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
